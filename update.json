@@ -1,6 +1,6 @@
 {
-  "latest_version": "1.0.0+2",
-  "apk_url": "https://github.com/suongwatthana12-wq/Update.json/releases/download/V1.0.0+2/app-release.apk",
+  "latest_version": "1.0.1",
+  "apk_url": "https://github.com/suongwatthana12-wq/Update.json/releases/download/V1.0.1/app-release.apk",
   "changelog": "- មានកំណែអាប់ដេតថ្មី",
   "force_update": false,
   "min_supported_build": 1
