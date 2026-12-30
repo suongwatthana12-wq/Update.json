@@ -2,10 +2,7 @@
   "latest_version": "1.0.2",
   "latest_build": 3,
   "apk_url": "https://github.com/suongwatthana12-wq/Update.json/releases/download/V1.0.2/app-release.apk",
-  "changelog": " មានកំណែអាប់ដេតថ្មីលើផ្នែកខ្លះៗ
-                1. ប្តូរពណ៌​ ICON នឹង កែប្រែ UI 
-                2. បន្ថែមមុខងារ Remind All Sport 
-                3. Opensubtitle & Subsource នៅលើ Player ",
+  "changelog": " មានកំណែអាប់ដេតថ្មីលើផ្នែកខ្លះៗ ប្តូរពណ៌​ ICON នឹង កែប្រែ UI ,បន្ថែមមុខងារ Remind All Sport នឹង Opensubtitle & Subsource នៅលើ Player ",
   "force_update": false,
   "min_supported_build": 1
 }
